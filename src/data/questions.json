@@ -1,0 +1,136 @@
+{
+  "maps": [
+    {
+      "id": "polaris",
+      "name": "Polaris",
+      "questions": [
+        {
+          "image": "/images/polaris/polaris_glacier.jpg",
+          "answers": ["Glacier"]
+        },
+        {
+          "image": "/images/polaris/polaris_crevasse.JPG",
+          "answers": ["Crevasse"]
+        },
+        {
+          "image": "/images/polaris/polaris_grille.JPG",
+          "answers": ["Grille"]
+        },
+        {
+          "image": "/images/polaris/polaris_longueback.JPG",
+          "answers": ["Longue Back", "Fond Back"]
+        },
+        {
+          "image": "/images/polaris/polaris_PC.JPG",
+          "answers": ["PC"]
+        },
+        {
+          "image": "/images/polaris/polaris_pigeon.JPG",
+          "answers": ["Pigeon", "Pigeonnier"]
+        },
+        {
+          "image": "/images/polaris/polaris_poubelle.JPG",
+          "answers": ["Poubelle", "Pos ESTAC"]
+        },
+        {
+          "image": "/images/polaris/polaris_pute.JPG",
+          "answers": ["Pute"]
+        },
+        {
+          "image": "/images/polaris/polaris_renfort.JPG",
+          "answers": ["Renfort"]
+        },
+        {
+          "image": "/images/polaris/polaris_spawnkill.JPG",
+          "answers": ["Spawnkill", "Microligne", "Croix"]
+        },
+        {
+          "image": "/images/polaris/polaris_T.JPG",
+          "answers": ["T"]
+        },
+        {
+          "image": "/images/polaris/polaris_topavance.JPG",
+          "answers": ["Top Avancé"]
+        },
+        {
+          "image": "/images/polaris/polaris_topmid.JPG",
+          "answers": ["Top Mid"]
+        },
+        {
+          "image": "/images/polaris/polaris_toprecule.JPG",
+          "answers": ["Top Reculé"]
+        }
+      ]
+    },
+    {
+      "id": "the-cliffs",
+      "name": "The Cliffs",
+      "questions": [
+        {
+          "image": "/images/the-cliffs/position-01.jpg",
+          "answers": ["Falaise Ouest", "West Cliff"]
+        }
+      ]
+    },
+    {
+      "id": "silva",
+      "name": "Silva",
+      "questions": [
+        {
+          "image": "/images/silva/position-01.jpg",
+          "answers": ["Clairière", "Glade"]
+        }
+      ]
+    },
+    {
+      "id": "lunar-outpost",
+      "name": "Lunar Outpost",
+      "questions": [
+        {
+          "image": "/images/lunar-outpost/position-01.jpg",
+          "answers": ["Sas principal", "Main Airlock"]
+        }
+      ]
+    },
+    {
+      "id": "atlantis",
+      "name": "Atlantis",
+      "questions": [
+        {
+          "image": "/images/atlantis/position-01.jpg",
+          "answers": ["Temple", "Temple central"]
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Engine",
+      "questions": [
+        {
+          "image": "/images/engine/position-01.jpg",
+          "answers": ["Salle des machines", "Engine Room"]
+        }
+      ]
+    },
+    {
+      "id": "helios-station",
+      "name": "Helios Station",
+      "questions": [
+        {
+          "image": "/images/helios-station/position-01.jpg",
+          "answers": ["Pont de commande", "Bridge"]
+        }
+      ]
+    },
+    {
+      "id": "horizon",
+      "name": "Horizon",
+      "questions": [
+        {
+          "image": "/images/horizon/position-01.jpg",
+          "answers": ["Quai Est", "East Dock"]
+        }
+      ]
+    }
+  ]
+}
